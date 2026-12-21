@@ -7,7 +7,7 @@ posts: list[dict] = [
     {
         "id": 1,
         "author": "Corey Schafer",
-        "title": "FastAPI is Awesome",
+        "title": "FastAPI is an awesome Framework",
         "content": "This framework is really easy to use and super fast.",
         "date_posted": "April 20, 2025",
     },
