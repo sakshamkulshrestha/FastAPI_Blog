@@ -5,7 +5,7 @@ a blog backend built with fastapi and python 3.14, featuring rest api endpoints 
 ## setup
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/sakshamkulshrestha/FastAPI_Blog
 cd FastAPI_Blog
 uv sync
 uv run fastapi dev main.py
